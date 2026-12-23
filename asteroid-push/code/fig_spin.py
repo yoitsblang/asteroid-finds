@@ -1,0 +1,11 @@
+import numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.family':'Segoe UI','font.size':11,'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#c3c2b7','xtick.color':'#52514e','ytick.color':'#52514e','axes.labelcolor':'#52514e','text.color':'#0b0b0b'})
+B=[(-.94,-.87,.24),(-.64,-.19,.59),(-.38,-1.47,1.34),(0,4.07,1.77),(.38,1.99,1.18),(.64,1.67,.54),(.94,1.82,.29)]
+x,y,e=np.array(B).T; f,(a,b)=plt.subplots(1,2,figsize=(11,4.6),facecolor='#fcfcfb',gridspec_kw={'width_ratios':[1.15,1]})
+for q in (a,b): q.set_facecolor('#fcfcfb'); q.grid(axis='y',color='#e1e0d9',lw=.8); q.set_axisbelow(True); q.tick_params(length=0)
+a.axhline(0,color='#c3c2b7',lw=1); t=np.array([-1,1]); w=1/e**2; k=1.45; c0=(w*(y-k*x)).sum()/w.sum(); a.plot(t,k*t+c0,color='#898781',lw=2,zorder=1); a.errorbar(x,y,e,fmt='o',ms=8,color='#2a78d6',ecolor='#2a78d6',elinewidth=2,mec='#fcfcfb',mew=1.5)
+a.set_xlabel('Spin direction (cosine of the axis angle)'); a.set_ylabel('Drift x size, 0.0001 AU per million years x km'); a.set_xticks([-1,0,1]); a.set_xticklabels(['backward\n-1','on its side\n0','forward\n+1']); a.set_title('Forward spinners drift outward, backward inward',loc='left',fontsize=12,fontweight='semibold'); a.text(.12,-2.5,'16,773 asteroids, 8 errors',color='#52514e')
+n=['under 0.55\n(long)','0.55-0.70','0.70-0.85','over 0.85\n(round)']; X=np.arange(4); r=np.array([[1,.13],[.64,.15],[.35,.17],[.21,.21]]); s=np.array([[1,.04],[1.03,.03],[.75,.03],[.41,.06]]); d=np.array([.90,.90,.78,.57])/.90
+b.errorbar(X-.08,r[:,0],r[:,1],fmt='o',ms=8,color='#2a78d6',elinewidth=2,mec='#fcfcfb',mew=1.5,label='Measured push'); b.errorbar(X+.08,s[:,0],s[:,1],fmt='s',ms=8,color='#eb6834',elinewidth=2,mec='#fcfcfb',mew=1.5,label='Spin side fits the side in the family'); b.plot(X+.2,d,'D',ms=7,color='#1baf7a',mec='#fcfcfb',mew=1.5,label='Spin side agrees with other models')
+b.set_xticks(X); b.set_xticklabels(n); b.set_ylim(-.1,1.25); b.set_xlabel('Shape (short axis / long axis)'); b.set_ylabel('Relative to the longest asteroids'); b.set_title('Round asteroids: the spin side is often wrong',loc='left',fontsize=12,fontweight='semibold'); b.legend(frameon=False,loc='lower left',fontsize=10)
+f.tight_layout(w_pad=3); f.savefig('pub/spin_push.png',dpi=130)
