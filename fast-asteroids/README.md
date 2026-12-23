@@ -1,7 +1,8 @@
 # 35 asteroids that spin too fast for a loose pile of rock
 
 > **Checked against NASA's TESS space telescope, 23 December 2026.** TESS stares at one field for weeks, so it settles most doubts about once-a-day echoes and the number of bumps per turn.
-> - **113 fast spinners are now confirmed by two separate data sets**, the ground surveys and TESS. For 60 of them I found no published spin.
+> - **111 fast spinners are now confirmed by two separate data sets**, the ground surveys and TESS. For 58 of them I found no published spin. The two spins, ground and TESS, agree to 0.05% or better for all 58.
+> - **Corrected 23 December 2026:** this said 113 and 60. Checking against the asteroid lightcurve database (LCDB) and [Ďurech and Hanuš (2026)](https://arxiv.org/abs/2610.06082) showed that 106848 was already published (2.199 h), and that 10488 and 34116 most likely have four bumps per turn, so they turn in 2.448 and 4.172 hours. The database also had spins for 30320, 60716, 68303 and 509193 that my first search missed. They are now in the tables.
 > - **Secure list (35):** TESS could look at 23. 18 are confirmed, 2 are seen weakly at the right spin, 3 gave no answer. None is contradicted.
 > - **The two lower grades (205):** 88 have a clear answer. 62 are confirmed, 18 turn more slowly than listed (17 with three or four bumps per turn, one with a stronger half wave), and 8 show another period. The other 117 were too faint, unclear or not observed.
 > - **How to tell good from bad:** all 18 slower ones swing by less than 0.15 magnitudes. Of those that swing more, TESS confirmed 58 and showed another period for 2.
@@ -98,6 +99,7 @@ Size runs from bright rock (albedo 0.24) to dark rock (0.06). S is the evidence,
 - **430203:** published as 2.07395 hours, exactly 1.5 times the 1.3826 here. It is the same wave read as three humps per turn. That search did not look below 2 hours.
 
 ## Mistakes I made on the way
+- For "already published" I relied on one collection (SsODNet) and a few papers. The LCDB and the newest catalogue held six more. Both are now checked for every asteroid here.
 - My first bar (8 above the shuffles) was too low. I had miscounted how many scrambled asteroids had been searched, and only noticed after looking at candidates. I raised the bar to 14 and tested it on four times as many.
 - An early test of the confirmation step used the wrong data and was thrown out.
 - The first version of the rate had the smallest asteroids twice as high, because the planted waves were weaker than I took them for.

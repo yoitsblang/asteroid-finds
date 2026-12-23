@@ -1,6 +1,6 @@
 number,spin_h_two_bumps,brightness_waves_per_day,tess_strength_z,published_spins_h
 857613,1.0305,46.5772,66,none found
-10488,1.2237,39.2261,27,none found
+10488,1.2237,39.2261,27,2.448 (2026; four bumps per turn)
 667733,1.2835,37.3979,72,none found
 357579,1.3936,34.4425,17,none found
 66034,1.6043,29.9203,20,none found
@@ -31,4 +31,4 @@ number,spin_h_two_bumps,brightness_waves_per_day,tess_strength_z,published_spins
 161553,2.1868,21.9499,30,none found
 29493,2.1870,21.9477,49,none found
 93547,2.1879,21.9393,131,7.9479 (2026)
-106848,2.1989,21.8295,397,none found
+106848,2.1989,21.8295,397,2.199 (2023)
