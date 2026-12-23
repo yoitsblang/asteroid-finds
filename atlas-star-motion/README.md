@@ -32,10 +32,13 @@ ATLAS is the network of telescopes that watches the whole sky every night for as
 | ATLAS Hawaii | T05, T08 | 10.4 +- 0.2, 10.4 +- 0.3 years |
 | ATLAS South Africa, Chile | M22, W68 | 10.3 +- 0.2, 11.0 +- 0.2 years |
 | ATLAS Tenerife | R17 | 9.6 +- 0.2 years |
+| Space Surveillance Telescope, Australia | P07 | 22.0 +- 0.7 years |
 | ZTF (reports the first Gaia catalogue) | I41 | 10.4 +- 1.1 years |
 | Catalina | G96 | 1.9 +- 0.4 years |
 | Pan-STARRS | F51, F52 | 0.2 +- 0.1, 1.1 +- 0.2 years |
 | Rubin | X05 | -0.2 +- 0.1 years |
+
+The Space Surveillance Telescope has the same fault with an older date: 19.3 +- 1.1 years in 2020, 20.3 +- 0.3 in 2021, 22.2 +- 0.5 in 2022, 26.8 +- 0.8 in 2026. That fits stars left where they stood in the year 2000. At its former place in New Mexico (G45) it was 17.8 +- 0.4 years in 2016. It names the catalogue Gaia 2 as well.
 
 Every telescope and year: [all_telescopes_by_year.txt](all_telescopes_by_year.txt). The errors come from resampling the asteroids and do not contain the choice of the stars (see below).
 

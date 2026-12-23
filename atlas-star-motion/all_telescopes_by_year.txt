@@ -135,3 +135,18 @@ D29
    2021 other  nights   1872 asteroids  752:  -2.2 +- 0.6 years behind; air +22, constant RA -63 Dec +2
 X05
    2025 Gaia3  nights   8782 asteroids  992:  -0.2 +- 0.1 years behind; air -2, constant RA +1 Dec -1
+P07
+   2020 Gaia2  nights    635 asteroids  302:  19.3 +- 1.1 years behind; air -15, constant RA -57 Dec -45
+   2021 Gaia2  nights   5885 asteroids  939:  20.3 +- 0.3 years behind; air -1, constant RA -23 Dec -17
+   2022 Gaia2  nights   7646 asteroids  847:  22.2 +- 0.5 years behind; air -0, constant RA -25 Dec -10
+   2023 Gaia2  nights   3166 asteroids  608:  21.7 +- 0.7 years behind; air -12, constant RA -3 Dec -3
+   2024 Gaia2  nights   1644 asteroids  437:  25.5 +- 1.1 years behind; air +34, constant RA +9 Dec +11
+   2025 Gaia2  nights   6304 asteroids  962:  22.0 +- 0.7 years behind; air -37, constant RA -40 Dec -36
+   2026 Gaia2  nights   1475 asteroids  496:  26.8 +- 0.8 years behind; air -38, constant RA -21 Dec -98
+G45
+   2015 Gaia2  nights    147 asteroids  119:  24.3 +- 4.4 years behind; air +13, constant RA +10 Dec +26
+   2016 Gaia2  nights   1339 asteroids  266:  18.8 +- 1.0 years behind; air -17, constant RA -5 Dec +64
+   2017 Gaia2  nights   1016 asteroids  236:  18.5 +- 2.2 years behind; air -7, constant RA +3 Dec +52
+   2015 other  nights   7093 asteroids  926:  17.1 +- 0.4 years behind; air +7, constant RA -13 Dec +35
+   2016 other  nights   4575 asteroids 1092:  17.8 +- 0.4 years behind; air -2, constant RA -24 Dec +43
+   2017 other  nights   1723 asteroids  531:  16.4 +- 0.8 years behind; air -13, constant RA +1 Dec +51
