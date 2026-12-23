@@ -4,9 +4,13 @@
 > - **111 fast spinners are now confirmed by two separate data sets**, the ground surveys and TESS. For 58 of them I found no published spin. The two spins, ground and TESS, agree to 0.05% or better for all 58.
 > - **Corrected 23 December 2026:** this said 113 and 60. Checking against the asteroid lightcurve database (LCDB) and [Ďurech and Hanuš (2026)](https://arxiv.org/abs/2610.06082) showed that 106848 was already published (2.199 h), and that 10488 and 34116 most likely have four bumps per turn, so they turn in 2.448 and 4.172 hours. The database also had spins for 30320, 60716, 68303 and 509193 that my first search missed. They are now in the tables.
 > - **Secure list (35):** TESS could look at 23. 18 are confirmed, 2 are seen weakly at the right spin, 3 gave no answer. None is contradicted.
-> - **The two lower grades (205):** 88 have a clear answer. 62 are confirmed, 18 turn more slowly than listed (17 with three or four bumps per turn, one with a stronger half wave), and 8 show another period. The other 117 were too faint, unclear or not observed.
+> - **The two lower grades (205):** 88 have a clear answer. 61 are confirmed, one (34116) keeps its rhythm but probably has four bumps, 18 turn more slowly than listed (17 with three or four bumps per turn, one with a stronger half wave), and 8 show another period. The other 117 were too faint, unclear or not observed.
 > - **How to tell good from bad:** all 18 slower ones swing by less than 0.15 magnitudes. Of those that swing more, TESS confirmed 58 and showed another period for 2.
-> - `fast_spinners.csv` has the TESS result for each one. Trust that column over the listed spin. `extra_confirmed_by_tess.csv` has 33 more that had not reached this page and that TESS confirmed at the predicted rhythm.
+> - `fast_spinners.csv` has the TESS result for each one. Trust that column over the listed spin. `extra_confirmed_by_tess.csv` has 33 more that had not reached this page and that TESS confirmed at the predicted rhythm (32 are fast, 10488 has four bumps). `new_spins_from_tess.csv` has the 58 new ones as TESS alone measures them, with errors, dates and viewing angles.
+
+![Brightness through one turn, from TESS](tess_curves.png)
+
+*Fifteen of the 58, folded on one turn.*
 
 Most asteroids bigger than about 200 metres are thought to be loose piles of rock. Spin a pile of ordinary density faster than about once in 2.2 hours and it flies apart, unless something besides gravity holds it. Asteroids that break this limit show what that something is.
 
