@@ -1,0 +1,11 @@
+station, year: asteroid-years | average Dec error, 68% size of the yearly average in RA, Dec, total | the same after the correction (mas)
+T05 2024 610 | Dec +56, 74 70 101 | Dec +4, 30 30 48
+T05 2025 718 | Dec +64, 49 79 96 | Dec +2, 32 33 51
+T08 2024 540 | Dec +54, 73 68 102 | Dec +3, 35 33 55
+T08 2025 864 | Dec +68, 51 82 97 | Dec +4, 30 31 48
+M22 2024 527 | Dec +43, 79 58 97 | Dec -5, 30 30 49
+M22 2025 944 | Dec +68, 50 82 100 | Dec -0, 29 29 45
+W68 2024 504 | Dec +43, 75 58 96 | Dec -6, 32 33 52
+W68 2025 794 | Dec +62, 57 77 99 | Dec -3, 31 29 47
+R17 2025 812 | Dec +70, 46 79 93 | Dec -1, 20 19 30
+X05 2025 615 | Dec -1, 7 4 8 | Dec -76, 33 81 88
