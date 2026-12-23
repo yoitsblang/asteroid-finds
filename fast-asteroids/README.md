@@ -1,9 +1,11 @@
 # 35 asteroids that spin too fast for a loose pile of rock
 
 > **Checked against NASA's TESS space telescope, 23 December 2026.** TESS stares at one field for weeks, so it settles most doubts about once-a-day echoes and the number of bumps per turn.
-> - **Secure list:** TESS could look at 23 of the 35. 18 are confirmed, 2 are seen weakly at the right spin, 3 gave no answer. None is contradicted.
-> - **The two lower grades (205):** 66 have a clear answer so far. 43 are confirmed as fast, 17 have three or four bumps per turn and so turn more slowly than listed, and 6 show another period. About 60 are still being measured.
-> - `fast_spinners.csv` has the TESS result for each one. Trust that column over the listed spin. The section "How common they are" was made before this check and has not been redone.
+> - **113 fast spinners are now confirmed by two separate data sets**, the ground surveys and TESS. For 60 of them I found no published spin.
+> - **Secure list (35):** TESS could look at 23. 18 are confirmed, 2 are seen weakly at the right spin, 3 gave no answer. None is contradicted.
+> - **The two lower grades (205):** 88 have a clear answer. 62 are confirmed, 18 turn more slowly than listed (17 with three or four bumps per turn, one with a stronger half wave), and 8 show another period. The other 117 were too faint, unclear or not observed.
+> - **How to tell good from bad:** all 18 slower ones swing by less than 0.15 magnitudes. Of those that swing more, TESS confirmed 58 and showed another period for 2.
+> - `fast_spinners.csv` has the TESS result for each one. Trust that column over the listed spin. `extra_confirmed_by_tess.csv` has 33 more that had not reached this page and that TESS confirmed at the predicted rhythm.
 
 Most asteroids bigger than about 200 metres are thought to be loose piles of rock. Spin a pile of ordinary density faster than about once in 2.2 hours and it flies apart, unless something besides gravity holds it. Asteroids that break this limit show what that something is.
 
@@ -21,7 +23,7 @@ Planted fake waves show what share the search finds, so the count can be correct
 
 ![Rate against size](how_common.png)
 
-- This uses the 66 fast spinners in these four size groups with a swing of 0.3 magnitudes or more. 34 of them are on the "likely" list and not on the secure one.
+- This uses the 66 fast spinners in these four size groups with a swing of 0.3 magnitudes or more. 34 of them are on the "likely" list and not on the secure one. TESS could judge 24 of the big swingers on the two lists, and all 24 are right. Redone with those verdicts, the four rates are 5, 8, 32 and 92 per 100,000 (the chart shows 5, 9, 32 and 96).
 - Over the whole belt the rate rises about 20-fold from the largest size group to the smallest. Part of that is a change in the mix: the smallest group holds far more inner-belt asteroids. **Inside the inner belt alone the rise is only about 3 to 5-fold**, and with the secure ones alone it is not significant.
 - A rise toward small sizes fits cohesion (weak sticking between grains). It also fits faster spin-up by sunlight, or solid fragments. This does not decide between them.
 - **A hint about the outer belt:** beyond 2.82 times Earth's distance one was found, where the middle belt's rate predicts 7.6. My own rule asked for more than 8 before calling it a result. Outer asteroids are darker, so they are larger at the same brightness, which may be the whole reason.
@@ -90,6 +92,8 @@ Size runs from bright rock (albedo 0.24) to dark rock (0.06). S is the evidence,
 - The likely list contains wrong spins. 849371 is 1.353 h here and 1.393 h in Rubin's list, a once-a-day echo apart.
 
 ## Two earlier values explained
+- **9942:** listed as 0.995 hours at first, and published as 3.071. TESS shows four bumps per turn and a turn of 1.99 hours, so both were wrong.
+- **18265:** published as 21.2 and 47.0 hours. Ground data and TESS both say 1.388 hours.
 - **162764:** published as 2.3256 hours from TESS. TESS took one picture every 30 minutes, and 2.3256 hours is what a true 1.7557 hours looks like through that.
 - **430203:** published as 2.07395 hours, exactly 1.5 times the 1.3826 here. It is the same wave read as three humps per turn. That search did not look below 2 hours.
 
