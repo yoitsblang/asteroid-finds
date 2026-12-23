@@ -35,13 +35,20 @@ The second reader was a separate Claude session that wrote its own software and 
 The Catalina pictures are much shallower but agree. On the two nights with no star in the way, the extra light points to 248 degrees (11 September) and 273 degrees (6 October). Dust released around 30 July should point to 249 and 278.
 
 ## When, and how much
-- **When:** it was normal on 19 June 2024 and bright on 16 August. If the dust came off in one burst, the tail directions put it **around 30 July 2024, most likely between 18 July and 8 August**. A slower release over weeks is not ruled out.
+- **When:** if the dust came off in one burst, the tail directions put it **around 30 July 2024, most likely between 18 July and 8 August**.
+- **A second, separate check gives the same date.** The Palomar telescope (ZTF) took pictures of that part of the sky on many nights that summer. I wrote down the test first, then measured the asteroid in them. It was normal on 29 and 31 July and about 1.7 times as bright as normal from 3 to 5 August on. The best start is **30 July, between 24 July and 4 August**. A steady brightness all summer fits far worse (chi-square 46 against 16, for 22 nights).
+
+![Palomar brightness](date.png)
+
+*Each point is one night, in green and red light together. "Normal" comes from the same asteroid in October 2019 and one night of March 2022, and is good to about 10 to 20%. Nights with an error above 0.5 are left out here; all are in `ztf_by_night.csv`. The black line is the best fit.*
+
 - **How much:** on 16 August the dust reflected about 60% as much light as the asteroid itself. That is roughly 1 to 20 million kilograms if the grains are 0.1 to 1 mm across. The grain size is an assumption, and the answer scales with it.
 
 ## What is not proven
 - **Why it happened.** A hit by a small rock, a spin fast enough to shed its surface, and buried ice are all possible. It was about a year past its closest point to the Sun, so there is no clear sign of ice.
 - **Whether it has happened before or will again.** No earlier year has good coverage at the same point of the orbit.
-- The deep picture is a single exposure. The case rests on it together with the brightness record and the two Catalina nights.
+- The deep picture is a single exposure. The case rests on it together with the brightness record of four telescopes and the two Catalina nights.
+- **Slow or sudden.** The Palomar nights fit a rise within about a week. A slower release that began in late July is not ruled out.
 - Its spin is unknown.
 
 A deep picture of it now, and one near its next closest approach to the Sun in December 2028, would help most.
@@ -49,9 +56,10 @@ A deep picture of it now, and one near its next closest approach to the Sun in D
 ## Mistakes I made on the way
 - I first counted a tail on 1 November 2024. A faint star sits in exactly that direction, so I withdrew that night.
 - Quiet-year Catalina pictures from March 2022 seemed to show a weaker "tail" too. Those turned out to be background stars.
+- I first wrote in my log that Palomar had no public pictures of that place after 2020. My search had failed; there are more than 60 from that summer.
 - The nights of 3 and 24 September 2024 have faint stars on the same side in some frames, so I do not count them as clean.
 
 ## Files
-`brightness_by_night.csv` has the nightly averages. `rules_and_log.md` has the rules, the predictions and every correction as they were written. `code/` has the programs; they expect files and paths from the PC they ran on, so read them as a record.
+`brightness_by_night.csv` has the nightly averages, `ztf_by_night.csv` the Palomar ones. `rules_and_log.md` has the rules, the predictions and every correction as they were written. `code/` has the programs; they expect files and paths from the PC they ran on, so read them as a record.
 
-*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. Data: Minor Planet Center and the surveys that report to it, NOIRLab Astro Data Archive (DECam, DELVE), Catalina Sky Survey through the SBN CATCH archive, DESI Legacy Surveys DR10, Pan-STARRS1, JPL Horizons, and the CADC Solar System Object Image Search.*
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. Data: Minor Planet Center and the surveys that report to it, NOIRLab Astro Data Archive (DECam, DELVE), Catalina Sky Survey through the SBN CATCH archive, Zwicky Transient Facility through IRSA, DESI Legacy Surveys DR10, Pan-STARRS1, JPL Horizons, and the CADC Solar System Object Image Search.*
