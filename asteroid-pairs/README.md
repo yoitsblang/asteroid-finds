@@ -1,5 +1,7 @@
 # Asteroids with two names, asteroids split in two, and how fast the halves spin
 
+> **Correction, 23 December 2026.** The spin given here for 178457 (12.6085 h) is wrong: NASA's TESS space telescope shows 5.033 h in two separate visits. TESS confirmed eight of the other new spins (14191, 28646, 46319, 46680, 97868, 111298, 125887, 326894). The table has not been corrected yet.
+
 Results from the Minor Planet Center catalogue of 22 December 2026 (1.6 million orbits), its raw measurements, and NASA/JPL Horizons.
 
 ## 1. 643 asteroids listed under two names

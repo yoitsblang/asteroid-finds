@@ -1,5 +1,7 @@
 # 35 asteroids that spin too fast for a loose pile of rock
 
+> **Correction, 23 December 2026.** Checked against NASA's TESS space telescope: none of the "secure" spins with a clear TESS signal was refuted. The two lower grades are overstated. Of the first 18 of those that TESS could answer, 10 turn more slowly than listed (seven show three bumps per turn, two show four, one has a stronger half wave), so treat every spin outside the "secure" grade as unconfirmed. The table has not been corrected yet.
+
 Most asteroids bigger than about 200 metres are thought to be loose piles of rock. Spin a pile of ordinary density faster than about once in 2.2 hours and it flies apart, unless something besides gravity holds it. Asteroids that break this limit show what that something is.
 
 I searched the brightness records of **all 620,333 numbered asteroids with enough measurements** in the Minor Planet Center's public archive (ATLAS, ZTF, Pan-STARRS, Catalina, Rubin). 35 come out as secure fast spinners. For **27 of them I found no earlier publication of that spin**. Another 205 are likely fast, with the exact spin or the shape still open.
