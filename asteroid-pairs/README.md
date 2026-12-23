@@ -1,6 +1,6 @@
 # Asteroids with two names, asteroids split in two, and how fast the halves spin
 
-> **Correction, 23 December 2026.** The spin given here for 178457 (12.6085 h) is wrong: NASA's TESS space telescope shows 5.033 h in two separate visits. TESS confirmed eight of the other new spins (14191, 28646, 46319, 46680, 97868, 111298, 125887, 326894). The table has not been corrected yet.
+> **Updated 23 December 2026** with a check by NASA's TESS space telescope. One spin was wrong and is corrected: 178457 turns in 5.033 hours, not 12.6085. It belongs to a known pair and is not part of the claim in section 3. A first batch of 56 double listings went to the Minor Planet Center on 23 December; it has not decided on them yet.
 
 Results from the Minor Planet Center catalogue of 22 December 2026 (1.6 million orbits), its raw measurements, and NASA/JPL Horizons.
 
@@ -62,6 +62,12 @@ The last row means the test overlooks some real pairs. It does not weaken the on
 | Known smaller halves, measured without looking first | 3 of 3 match a published dedicated measurement |
 | Same period from each half of the data | 4 of the 8 identical, 3 supported by both halves, 1 shaky (2001 KS19) |
 | Known pairs through the same tool | 11 of 15 spin fast |
+
+**TESS check (23 December 2026).** I measured the same asteroids in the raw pictures of NASA's TESS space telescope, which stares at one field for weeks. The spin was not given to the program beforehand.
+
+- **Of the 11 spins TESS could look at, 8 are confirmed, 1 was wrong (178457) and 2 gave no clear answer** (77592 and 122074). The other 8 were too faint or never in view.
+- Four of the 8 bigger halves behind the claim above are among the confirmed ones: 28646, 46319, 46680 and 97868.
+- **New from TESS, all bigger halves of the 61 pairs:** 152737 turns in 2.445 hours and 183922 in 6.02 hours. (48514), from the youngest strong pair, shows 15.60 hours in one visit. That is slow, so it counts against the pattern. (356713) shows 2.004 hours in one visit, with the shape not checked. I found no published spin for any of the four.
 
 **Weak points.** Eight is a small number. If all spins slower than one turn per 24 hours are left out, the chance by luck rises to 0.02, and to 0.05 for a 12-hour cut. One new pair, (47387) 1999 XF103, has a published slow spin of 26.4 hours that these data could not confirm or refute. One smaller half, (541818) 2012 AX10, came out at 25.7 hours against 55.35 published, so it is left off the list.
 
