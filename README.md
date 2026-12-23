@@ -6,6 +6,7 @@ Searches through public asteroid data, with the lists, the tests and the mistake
 |---|---|
 | [asteroid-273021](asteroid-273021/README.md) | An asteroid that threw off dust in summer 2024, with the picture of its tail. No earlier report found |
 | [atlas-star-motion](atlas-star-motion/README.md) | The ATLAS asteroid telescopes use star positions from 2015 without the motion of the stars since. Size, proof and a correction |
+| [asteroid-masses](asteroid-masses/README.md) | 155 asteroids weighed by the flybys of 11,018 small ones, with Gaia, 20 ground telescopes and the first Rubin positions. Ceres and Vesta within 0.03% of the Dawn spacecraft; three not weighed this way before |
 | [asteroid-push](asteroid-push/README.md) | Sunlight steers main-belt asteroids: an independent check with 16,773 asteroids (8 errors), and why round asteroids seem to resist: their listed spin directions are often wrong |
 | [quiet-asteroids](quiet-asteroids/README.md) | Three searches for hidden dust around ordinary asteroids, all empty: no hidden comet among 90,417, no thin haze, and the idea that 5% have faint tails does not hold |
 | [fast-asteroids](fast-asteroids/README.md) | Asteroids that spin too fast for a loose pile of rock, from a search of all 620,333 numbered asteroids with enough data |
