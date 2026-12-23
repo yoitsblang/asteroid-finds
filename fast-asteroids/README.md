@@ -83,7 +83,7 @@ Size runs from bright rock (albedo 0.24) to dark rock (0.06). S is the evidence,
 | Spins others had already published | 8 of the 35 are recovered. One of them, 44145, was confirmed by others with dedicated telescope time. |
 
 ## What is not proven
-- TESS followed 18 of them for weeks, but in light gathered over two to ten minutes at a time and at the limit of what it can see. I know of no larger telescope that followed one of the new ones through full turns in one night. That is the test that counts: when [Novaković and Gutiérrez (2025)](https://arxiv.org/abs/2509.06533) did it for 14 earlier candidates from sparse surveys, 4 were confirmed. The archive has 41770 as bright as magnitude 15.1, and 53470 and 61977 at 16.7.
+- TESS followed 18 of them for weeks, but it adds up light for 3 to 30 minutes at a time and most of these are near the limit of what it can see. I know of no larger telescope that followed one of the new ones through full turns in one night. That is the test that counts: when [Novaković and Gutiérrez (2025)](https://arxiv.org/abs/2509.06533) did it for 14 earlier candidates from sparse surveys, 4 were confirmed. The archive has 41770 as bright as magnitude 15.1, and 53470 and 61977 at 16.7.
 - **The two fastest, 748706 and 338238, rest on one good season each.**
 - 132298, 324356, 161991, 214115, 320867 and 174885 have a swing just above 0.3 and a spin just under 2.2 hours. If they had three humps per turn, they would be ordinary (3.1 to 3.3 hours). TESS shows no sign of that for 324356 and 161991, and only a weak signal for 132298 and 174885.
 - Sizes are guesses from brightness. A size can be wrong by a factor of two.
