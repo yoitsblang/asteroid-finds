@@ -1,0 +1,9 @@
+from ecl import *
+import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+n,f,P,h=int(sys.argv[1]),sys.argv[2],float(sys.argv[3]),float(sys.argv[4]); L=pickle.load(open('lc/'+f+'.pkl','rb')); t,y,w=prep(L); T=t[-1]-t[0]; c,fb,e,x=despin(t,y,w,24/h+np.linspace(-1.5/T,1.5/T,41),nh=8); s2=np.median((e*np.sqrt(w))**2)/.4549; w=w/s2; g=abs(e)*np.sqrt(w)<6; t,e,w=t[g],e[g],w[g]; print('spin %.4f h, noise per point %.4f'%(24/fb,1/np.sqrt(np.median(w))))
+PP=1/np.arange(1/8.,1/.6,1/(T*10)); Z=np.array([box(t,e,w,p)[0] for p in PP]); j=np.argsort(-Z)[:12]; print('best periods',[(round(PP[i],3),round(Z[i],1)) for i in j]); b=box(t,e,w,P); print('at P',np.round(b,3))
+ph=((t/P-b[1]+.5)%1)-.5; bb=np.linspace(-.5,.5,45); k=np.digitize(ph,bb)-1; m=np.array([(w[k==i]*e[k==i]).sum()/w[k==i].sum() if (k==i).any() else np.nan for i in range(44)]); s=np.array([1/np.sqrt(w[k==i].sum()) if (k==i).any() else np.nan for i in range(44)]); print('folded:',' '.join('%+.2f:%+.3f(%.3f)'%(a,q,r) for a,q,r in zip((bb[1:]+bb[:-1])/2,m,s)))
+cy=np.floor(t/P-b[1]+.5); inn=abs(ph)<b[2]/P/2; print('each dip:',' '.join('%d: %+.3f+-%.3f'%(c_,(w*e)[inn&(cy==c_)].sum()/w[inn&(cy==c_)].sum(),1/np.sqrt(w[inn&(cy==c_)].sum())) for c_ in np.unique(cy[inn])))
+fig,a=plt.subplots(3,1,figsize=(9,10)); a[0].plot(PP,Z,lw=.7); a[0].axvline(P,c='r',lw=.6); a[0].set_xscale('log'); a[1].errorbar((bb[1:]+bb[:-1])/2,m,s,fmt='o'); tb=np.arange(t[0],t[-1],.04); k=np.digitize(t,tb); a[2].errorbar([t[k==i].mean() for i in np.unique(k)],[(w[k==i]*e[k==i]).sum()/w[k==i].sum() for i in np.unique(k)],[1/np.sqrt(w[k==i].sum()) for i in np.unique(k)],fmt='.',ms=3,lw=.5); t0=b[1]*P
+for q in np.arange(np.ceil((t[0]-t0)/P),(t[-1]-t0)/P): a[2].axvline(t0+q*P,c='r',lw=.5); a[2].axvline(t0+(q+.5)*P,c='g',lw=.4)
+plt.tight_layout(); plt.savefig('see_%s.png'%f,dpi=75)

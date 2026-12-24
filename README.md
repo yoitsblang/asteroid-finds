@@ -5,6 +5,7 @@ Searches through public asteroid data, with the lists, the tests and the mistake
 | Folder | What is in it |
 |---|---|
 | [asteroid-273021](asteroid-273021/README.md) | An asteroid that threw off dust in summer 2024, with the picture of its tail. No earlier report found |
+| [hidden-moons](hidden-moons/README.md) | 40 asteroids whose light swings in a small circle, the sign of a moon, with the period of each: 6 known doubles, 13 earlier candidates of the Gaia team, 21 on no list found. For (6364) a second space telescope alone finds the same period. With dates to check them |
 | [telescope-clocks](telescope-clocks/README.md) | The clocks of 211 telescopes read from the asteroids. All ZTF positions measured from 2017 to 2020 carry a time about 15 seconds too early; 40 stations were off by more than a second in some year |
 | [atlas-star-motion](atlas-star-motion/README.md) | The ATLAS asteroid telescopes use star positions from 2015 without the motion of the stars since. Size, proof and a correction |
 | [hungaria-spreading](hungaria-spreading/README.md) | **Corrected 23 December, evening:** the drift of 4,438 asteroids of the Hungaria family grows with distance (15.6 errors), but the cause is open. It may be a false trend. The age first given here is withdrawn |
