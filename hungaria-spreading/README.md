@@ -1,4 +1,16 @@
-# An asteroid family seen spreading apart, and its age read from the speed
+# A drift that grows across the Hungaria asteroid family: spreading, or a false trend?
+
+> **Correction, 23 December 2026, 22:02. The first version of this page said the family is "seen spreading" and gave its age. That is not proven, and the age is withdrawn for now.** The numbers below are right and repeatable, but two tests say the cause may be something else:
+>
+> 1. **Asteroids outside the family do nearly the same.** I had compared family members of limited distance for their size with outsiders of every size. With the same limit for both, the outsiders give 44 +- 12 (171 asteroids) and the family 57 +- 4. The first version said 17 +- 11.
+> 2. **The drift follows the place, not the spin.** Sunlight pushes forward spinners outward and backward spinners inward. In the inner half the forward spinners move inward just as fast as the backward ones (-2.4 +- 0.4 and -2.5 +- 0.3, in 0.0001 AU per million years; 851 members with a spin from Gaia). Either about a quarter of those spin directions are wrong, or a false trend with distance from the Sun is in the data. I had run a form of this test at 18:08, before the first version went up, and did not report it. I should have.
+>
+> What speaks against a false trend: large asteroids of the zone show none (6 +- 15 in the family), and nine groups of telescopes agree. So it is open. I am looking for the cause, and the answer will stand here either way. **Please do not quote the age.**
+
+*The text below is the first version, for the record.*
+
+## First version: "An asteroid family seen spreading apart, and its age read from the speed"
+
 
 Long ago something smashed an asteroid near the inner edge of the asteroid belt. Thousands of pieces are left: the Hungaria family. Sunlight has been pushing the pieces ever since, some inward and some outward, by a few metres to a few tens of metres a year. That is the accepted reason why such families are spread out. The speeds of the pieces themselves had not been measured across an old family, as far as I can find.
 
