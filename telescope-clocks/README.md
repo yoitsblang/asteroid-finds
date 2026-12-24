@@ -23,7 +23,9 @@ Every measured position of an asteroid needs a time. If the time is wrong, the a
 
 **Why it happened, most likely.** [ZTF's own manual](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_explanatory_supplement.pdf) (June 2020, page 96) warns that the times written in its picture files are the start of the exposure and not the middle. It says nothing about the positions sent to the Minor Planet Center. The times there are the same start times.
 
-The fastest asteroids (over 0.2 arcseconds a second) seem to have had the right time all along (four nights before the change, +0.9 +- 0.3 seconds). ZTF finds those with a separate program for streaks. That may be why nobody seems to have written about it.
+The fastest asteroids (over 0.2 arcseconds a second) seem to have had the right time all along (four nights before the change, +0.9 +- 0.3 seconds). ZTF finds those with a separate program for streaks. That may be why nobody seems to have written about it. The exposure log confirms it for the asteroids on NASA's impact risk list: the streak program reports both ends of a trail, one with the start time and one with the end time, and both are right (275 pairs).
+
+**Does it matter for the impact risk list? Hardly.** 118 of the 2,282 objects on [JPL's Sentry list](https://cneos.jpl.nasa.gov/sentry/) have ZTF positions from before 2021, 782 in all. Only 23 positions of 9 objects carry the start time alone. Ten of them belong to (29075) 1950 DA, the first on the list, whose orbit also rests on radar and hundreds of other positions. The other eight: 2018 GE2, 2018 NW, 2018 WS, 2019 KL, 2020 OB, 2020 TD7, 2020 WN5, 2020 XF4. I did not compute their orbits again.
 
 **How big it is.** In my sample: 2.0 million positions of 33,268 asteroids. The usual shift is 0.14 arcseconds, for one in ten more than 0.25. For an asteroid passing close to Earth it can be 1 to 3 arcseconds.
 
