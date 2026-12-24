@@ -1,0 +1,2 @@
+"""the control group: same mixing number for ten or more asteroids where two bodies did NOT win"""
+import json,os; s=open('F:/Lopside/atlas/mix.py',encoding='utf8').read(); K=json.load(open('F:/Lopside/atlas/control.json')); s=s.replace("LST=[o for o in O if o['cls']!='open' or o['known']][int(A[3])::int(A[2])]","LST=[dict(u=k,cls='control',known=False) for k in K if os.path.exists(f'F:/Lopside/ztf/pf_{k}_1_touch.pkl') and os.path.exists(f'F:/Lopside/atlas/{k}.json')]").replace("atlas/mix{A[3]}_{A[2]}.json","atlas/mixC.json"); exec(s)

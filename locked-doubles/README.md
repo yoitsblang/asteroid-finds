@@ -1,16 +1,37 @@
 # Asteroids that eclipse themselves
 
-**In short.** Seven asteroids that everybody lists as single rocks look like pairs. In each one, two bodies circle each other and always show each other the same face. Seen from the side they hide each other twice per turn, and the light drops sharply.
+**In short.** I found 46 asteroids that everybody lists as single rocks and that look like pairs. In each one, two bodies circle each other and always show each other the same face. Seen from the side they hide each other twice per turn, and the light drops sharply.
 
-- **Very strong: (1365) Henyey and (1722) Goffin.**
-- **Strong: (9670) Magni and (9557).**
-- **Probable: (6674) Cezanne, (49938) and (66770).**
+- **Strong: 16**, among them (1365) Henyey and (1722) Goffin. For these, the ATLAS telescopes, which I never used to find or fit them, clearly prefer two bodies, too.
+- **Probable: 30.** The other telescopes prefer two bodies, ATLAS can't decide or the margin is smaller.
+- **Possible: 9 more.** They could also be two bodies that touch.
+- For scale: the [light curve database](https://minplanobs.org/mpinfo/php/lcdb.php) of 2023 has about 40 pairs of any kind whose turn equals their orbit.
 
-For all seven, two separate bodies fit better than a single rounded body and better than two touching ones. What light alone can't rule out is a thin bridge between the two halves, a space barbell. I know of no asteroid like that.
+What light alone can't rule out is a thin bridge between the two halves, a space barbell. I know of no asteroid like that. And nobody has seen the two bodies of any of these as two dots.
+
+![Twelve of the new pairs, seen by TESS](new-pairs.png)
+
+*Twelve of the clearest, picked by eye. Dots: the TESS space telescope, all turns laid on top of each other. Red: two bodies. Blue: the best that a single rounded body can do here. The two narrow drops are the moments when one body hides the other.*
+
+## Look for yourself: the next drops
+
+These can be checked right now or soon with a telescope of 30 to 50 cm. I wrote the times down on 24 December 2026, before they happen. Times are UT, seen from the Earth.
+
+| | Season | Brightness | One drop | Times |
+|---|---|---|---|---|
+| (37287) 2000 YM101 | now to March 2027 | 15.8 | 0.4 to 0.9 magnitudes, 2 hours | [92 drops](forecast_37287.csv) |
+| (35618) Tartu | now to March 2027 | 16.1 | 0.6 to 0.9 magnitudes, 2 hours | [225 drops](forecast_35618.csv) |
+| (11211) Saxena | February to May 2027 | 16.9 | 0.7 to 0.9 magnitudes, 2 hours | [153 drops](forecast_11211.csv) |
+| (56654) 2000 KU50 | now to March 2027 | 18.5 | 0.4 to 0.7 magnitudes, 3 hours | [139 drops](forecast_56654.csv) |
+| (6674) Cezanne | now to January 2027 | 18.6 | 0.3 to 0.4 magnitudes on top of the normal change | [68 drops](forecast_cezanne.csv) |
+
+(37287) is the brightest and the least sure: ATLAS caught only 17 measurements inside its foretold drops, and they show about half the depth. One good night can settle it. (11211) and (56654) are in the strong group.
+
+## Goffin, the prettiest one
 
 ![Goffin's double dips](goffin.png)
 
-*(1722) Goffin. Each drop has two dips. In one, a body passes in front of the other. In the other, its shadow falls on it. The gap must then equal the angle between the Sun and the telescope, seen from the asteroid. The red lines are that angle, not a fit.*
+*(1722) Goffin. Each drop has two dips. In one, a body passes in front of the other. In the other, its shadow falls on it. The gap must then equal the angle between the Sun and the telescope, seen from the asteroid and measured along the orbit. The red lines are that angle, not a fit.*
 
 | Goffin | Angle between Sun and telescope | Gap between the dips |
 |---|---|---|
@@ -18,115 +39,165 @@ For all seven, two separate bodies fit better than a single rounded body and bet
 | November 2021 | 17.1 | 16.4 +- 1.0 |
 | December 2021 | 20.0 | 19.5 +- 1 |
 
+## Henyey, from two sides
+
 ![Henyey in four months of TESS data](henyey.png)
 
-*(1365) Henyey. Dots: the TESS space telescope, all turns laid on top of each other. Red: two bodies. Blue: the best that a single rounded body can do here. From the side the light drops to 35 to 42%. From 25 degrees off nothing is hidden, and the drops are gone.*
+*(1365) Henyey. From the side the light drops to 35 to 42%. From 25 degrees off nothing is hidden, and the drops are gone.*
 
-## The pairs
+## The list
 
-"Misfit" says how badly a picture fails to match the measurements of all three telescopes: TESS, ZTF and Gaia, 2014 to 2026. Lower is better, and about as many as there are measurements is as good as it gets. All three pictures get the same free shape and may tilt the spin axis. The only difference is whether two parts may cover and shade each other.
+Three pictures were tried on every asteroid: one body, two bodies that touch, two bodies apart. All three get the same free shape and may tilt the spin axis. The only difference is whether two parts may cover and shade each other.
 
-| | How sure | Turn, hours | Misfit: one body | two touching | two apart | Measurements |
-|---|---|---|---|---|---|---|
-| **(1365) Henyey** | very strong | 31.46 | 3,027 | 1,884 | **952** | 957 |
-| **(1722) Goffin** | very strong | 29.1 | 1,772 | 1,503 | **1,396** | 921 |
-| **(9670) Magni** | strong | 22.4 | 1,315 | 936 | **786** | 786 |
-| **(9557) 1986 QL2** | strong | 53.6 | 764 | 619 | **392** | 614 |
-| **(6674) Cezanne** | probable | 36.6 | 1,122 | 734 | **505** | 535 |
-| **(49938) 1999 XS180** | probable | 25.1 | 944 | 568 | **460** | 589 |
-| **(66770) 1999 TH207** | probable | 76.4 | 651 | 700 | **530** | 579 |
+- The three middle columns say how badly each picture fails to match TESS, ZTF and Gaia, 2014 to 2026. Lower is better. About as many as there are measurements is as good as it gets.
+- **ATLAS** is the test afterwards: by how much two apart beat the better of the other two in ATLAS brightness, with nothing fitted again except the zero points and the phase curve. Plus: two apart win.
+- "Radii": the radius of one ball with the volume of both. More columns, also for the known pairs, are in [pairs.csv](pairs.csv).
 
-For Goffin my egg shapes are too simple: they make the double dip, but not deep enough. The checker's plain pair even loses to a single body there. For Goffin the gap is the evidence, not the misfit.
+**Strong**
+
+| | Turn, hours | One body | Two touching | Two apart | Points | ATLAS | Distance, radii | Next side view, brightness |
+|---|---|---|---|---|---|---|---|---|
+| (1365) Henyey | 31.5 | 3,027 | 1,884 | **952** | 957 | +432 | 5.5 to 6 | Feb 2032 to Jun 2032, 13.5 |
+| (1722) Goffin | 29.1 | 1,772 | 1,503 | **1,396** | 921 | +250 | 5 to 5.9 | Dec 2029 to Jul 2030, 15.3 |
+| (1965) van de Kamp* | 62.5 | 581 | 580 | **493** | 420 | +276 | 6.6 to 9.8 | Jan 2028 to Jun 2028, 15.3 |
+| (15272) 1991 GH | 34.5 | 815 | 838 | **668** | 578 | +271 | 5.6 to 6.6 | Jul 2032 to Sep 2032, 18.1 |
+| (8345) Ulmerspatz | 17.1 | 613 | 410 | **333** | 370 | +263 | 3.5 to 4.1 | Jun 2028 to Oct 2028, 16.4 |
+| (12051) Picha | 58.6 | 359 | 413 | **212** | 345 | +188 | 6.3 to 9.4 | Dec 2031 to May 2032, 16.3 |
+| (6674) Cezanne | 36.6 | 1,122 | 734 | **505** | 535 | +179 | 4.5 to 5.5 | Dec 2026 to Jan 2027, 18.6 |
+| (34873) 2001 UF6 | 41.8 | 680 | 639 | **467** | 565 | +177 | 6.4 to 7.5 | after 2032 |
+| (9670) Magni | 22.4 | 1,315 | 936 | **786** | 786 | +163 | 4.6 to 5.5 | after 2032 |
+| (56654) 2000 KU50 | 31.1 | 1,178 | 665 | **412** | 317 | +150 | 5.2 | Dec 2026 to Mar 2027, 18.5 |
+| (9557) 1986 QL2 | 53.6 | 764 | 619 | **392** | 614 | +145 | 7.5 to 8.8 | after 2032 |
+| (12587) 1999 RD95* | 49.5 | 863 | 773 | **660** | 503 | +129 | 5.6 to 7.1 | Jun 2031 to Dec 2031, 16.3 |
+| (15321) Donnadean | 18.2 | 1,164 | 721 | **606** | 579 | +87 | 3.7 | Dec 2027 to Jul 2028, 18.4 |
+| (11211) Saxena | 23.4 | 973 | 707 | **639** | 731 | +75 | 4.3 to 5.1 | Feb 2027 to May 2027, 16.9 |
+| (13543) Butler | 27.0 | 571 | 392 | **304** | 427 | +70 | 4.7 to 5.6 | Dec 2032 to Jan 2033, 18.7 |
+| (16941) 1998 GR7* | 25.3 | 1,098 | 472 | **408** | 628 | +66 | 3.8 to 5 | Feb 2029 to May 2029, 16.4 |
+
+**Probable**
+
+| | Turn, hours | One body | Two touching | Two apart | Points | ATLAS | Distance, radii | Next side view, brightness |
+|---|---|---|---|---|---|---|---|---|
+| (14233) 1999 XM169 | 50.9 | 347 | 330 | **273** | 433 | +99 | 5.8 to 8.5 | Aug 2028 to Dec 2028, 16.3 |
+| (9607) 1992 DS6 | 82.1 | 997 | 1,238 | **790** | 697 | +74 | 10 to 11.7 | Feb 2029 to Jul 2029, 15.6 |
+| (9255) Inoutadataka | 18.2 | 924 | 645 | **548** | 628 | +58 | 3.6 | May 2030 to Jul 2030, 18.4 |
+| (29866) 1999 FR46 | 58.3 | 824 | 731 | **515** | 462 | +57 | 6.3 to 9.3 | Aug 2027 to Feb 2028, 17.8 |
+| (44951) 1999 VD68 | 38.3 | 913 | 951 | **739** | 697 | +57 | 6 to 7.1 | Aug 2027 to Jan 2028, 17.7 |
+| (7463) Oukawamine | 25.2 | 453 | 267 | **208** | 338 | +53 | 3.6 to 4.5 | after 2032 |
+| (49938) 1999 XS180 | 25.1 | 944 | 568 | **460** | 589 | +53 | 3.5 to 4.4 | May 2032 to Dec 2032, 17.9 |
+| (42698) 1998 MB1 | 49.8 | 356 | 334 | **285** | 329 | +47 | 5.7 to 8.4 | Dec 2029 to Jan 2030, 19.9 |
+| (40909) 1999 TR152 | 57.7 | 781 | 737 | **494** | 557 | +47 | 7.9 | Feb 2030 to Jul 2030, 17.4 |
+| (16720) 1995 WT | 24.7 | 1,195 | 729 | **609** | 583 | +45 | 5.3 | May 2030 to Jun 2030, 18.8 |
+| (31379) 1998 XX51 | 44.0 | 292 | 248 | **202** | 367 | +41 | 6.6 to 7.7 | Dec 2026 to Feb 2027, 19.3 |
+| (13190) 1997 BN1 | 46.3 | 431 | 414 | **324** | 363 | +37 | 5.4 to 8 | May 2027 to Sep 2027, 17.1 |
+| (46998) 1998 TM30 | 35.5 | 977 | 713 | **425** | 300 | +32 | 5.7 to 6.7 | Jan 2030 to Aug 2030, 19.5 |
+| (32487) Eschrig | 38.0 | 663 | 384 | **319** | 418 | +30 | 6 to 7 | Dec 2026 to Jan 2027, 19.0 |
+| (66770) 1999 TH207 | 76.4 | 651 | 700 | **530** | 579 | +23 | 7.5 to 9 | Dec 2028 to Apr 2029, 17.4 |
+| (1699) Honkasalo | 11.2 | 1,019 | 905 | **857** | 524 | +20 | 2.6 to 3.1 | Nov 2027 to Mar 2028, 15.1 |
+| (24171) 1999 XE1 | 21.5 | 995 | 543 | **500** | 548 | +17 | 4.1 to 4.8 | Nov 2027 to Feb 2028, 16.4 |
+| (67017) 1999 XV132 | 11.0 | 824 | 659 | **614** | 563 | +15 | 3.1 | Jan 2028 to Aug 2028, 18.0 |
+| (41460) 2000 NC28 | 16.0 | 732 | 567 | **533** | 596 | +13 | 3.6 | Jun 2027 to Dec 2027, 17.2 |
+| (27483) 2000 GN93 | 33.3 | 651 | 441 | **374** | 528 | +11 | 5.5 to 6.4 | after 2032 |
+| (35618) Tartu | 20.2 | 1,161 | 974 | **906** | 845 | +9 | 3.9 to 4.6 | Dec 2026 to Mar 2027, 16.1 |
+| (51263) 2000 JM69* | 25.1 | 760 | 580 | **540** | 687 | +7 | 3.6 | Mar 2028 to Oct 2028, 18.4 |
+| (51944) 2001 QW194 | 53.5 | 1,192 | 1,153 | **1,059** | 879 | +3 | 5.9 to 7.5 | May 2029 to Dec 2029, 19.1 |
+| (30645) 6604 P-L | 66.0 | 670 | 671 | **553** | 447 | +2 | 6.8 to 8.6 | Jan 2027 to Jun 2027, 18.1 |
+| (16659) 1993 UH1 | 13.9 | 779 | 398 | **348** | 497 | -1 | 3.1 to 3.6 | Apr 2027 to May 2027, 19.4 |
+| (24513) 2001 BL35 | 17.6 | 423 | 312 | **282** | 481 | -1 | 2.8 to 3.6 | Dec 2026 to Jan 2027, 19.0 |
+| (11062) 1991 SN | 24.9 | 588 | 512 | **472** | 467 | -3 | 4.5 to 5.3 | Nov 2028 to Jan 2029, 17.4 |
+| (20647) Ryujiokazaki | 35.9 | 1,069 | 529 | **450** | 534 | -15 | 5.7 to 6.8 | Oct 2027 to May 2028, 17.8 |
+| (76172) 2000 ET31 | 82.3 | 371 | 306 | **192** | 309 | -15 | 7.9 to 11.7 | Mar 2029 to Jun 2029, 18.4 |
+| (37287) 2000 YM101* | 45.8 | 839 | 753 | **491** | 574 | -16 | 6.8 to 7.9 | Dec 2026 to Mar 2027, 15.8 |
+
+**Possible**
+
+| | Turn, hours | One body | Two touching | Two apart | Points | ATLAS | Distance, radii | Next side view, brightness |
+|---|---|---|---|---|---|---|---|---|
+| (6916) Lewispearce* | 23.5 | 581 | 478 | **454** | 711 | +111 | 4.8 | after 2032 |
+| (22078) 2000 AF149 | 21.1 | 365 | 298 | **283** | 498 | +35 | 3.2 to 4.7 | after 2032 |
+| (23111) Fritzperls | 24.7 | 3,274 | 3,522 | **3,173** | 486 | +33 | 4.5 to 5.3 | after 2032 |
+| (3755) Lecointe | 27.9 | 582 | 509 | **452** | 437 | +9 | 3.9 to 5.7 | Jul 2030 to Aug 2030, 18.4 |
+| (16146) 1999 XW170 | 21.7 | 777 | 497 | **463** | 335 | +5 | 3.3 to 4.8 | after 2032 |
+| (35754) 1999 GN50 | 26.0 | 455 | 467 | **393** | 238 | -7 | 5.4 | Feb 2030 to Mar 2030, 19.4 |
+| (22774) 1999 CA19 | 27.5 | 732 | 580 | **519** | 541 | -13 | 4.8 to 5.6 | after 2032 |
+| (28920) 2000 QC91 | 24.3 | 702 | 476 | **419** | 364 | -19 | 3.5 | Dec 2026 to Jan 2027, 19.5 |
+| (11511) Billknopf | 22.2 | 867 | 591 | **524** | 476 | -103 | 4.2 to 4.9 | Nov 2031 to Apr 2032, 16.6 |
+
+*\* The Gaia team had this one on a list of candidates first, because its light wobbles.*
+
+The groups follow a rule. In the fit, two apart must beat both other pictures by at least 60 (strong, probable) or 25 (possible), after allowing for rough data. "Strong" also needs ATLAS: by more than 65, which is more than any made-up single rock reached (next section). "Probable" is also 25 to 60 in the fit with a clear yes from ATLAS. If ATLAS says "touching", it is only possible. I wrote the first half of the rule down when 13 of the 52 results were in. The ATLAS half I wrote down after I had seen the ATLAS numbers, so the border between strong and probable is my choice. One asteroid, (9607), would be strong by the rule. The separate check could not confirm it, so it stands under probable.
+
+(6916) Lewispearce, one of the first two I found, misses the 25 by 1 in the fit. ATLAS prefers two bodies by 111, and Gaia's wobble points the same way (further down). By the rule it still stays "possible".
+
+For Goffin my egg shapes are too simple: they make the double dip, but not deep enough. There the gap is the evidence, not the misfit.
 
 ![Cezanne, Magni and 49938](more-pairs.png)
 
-*TESS again. Cezanne (left): one drop is deeper and pointed, the other has a flat bottom, so its two bodies are not equal. Its odd low dots near 0.4 are a glitch.*
+*Three more. Cezanne (left): one drop is deeper and pointed, the other has a flat bottom, so its two bodies are not equal. Its odd low dots near 0.4 are a glitch.*
+
+## Why it is not luck, and not lumpy rocks
+
+- **A telescope that knew nothing.** The fit alone had picked 51 new asteroids. The five ATLAS telescopes measured them 86,737 times, and none of that was used for the fits. Wherever two bodies and the best single body foretell a different brightness, ATLAS can decide. On a scale where 0 means one body and 1 means two, it says 0.84 +- 0.02. Against two touching bodies: 0.79 +- 0.02. The known pairs, measured the same way, give 0.93 +- 0.03. And (54368), which the fit had thrown out, gives 0.24 +- 0.17. For 5 of the 51 ATLAS did not agree well enough. Those are only on the "possible" list.
+- **TESS by itself.** TESS saw 32 of the 46 for at least one useful month. In every one of them its points alone, in the same fits, lie closer to two bodies than to one or to two touching ones. In 19 the margin is 25 or more, in 27 it is 10 or more. For the other 5 it is too small to count alone.
+- **Made-up rocks of known shape.** I put the real shapes of Eros and Ida, photographed by spacecraft, three lumpy peanuts and touching pairs in the place of 6 of my asteroids: same nights, same noise, same steps. Not one of the 30 single rocks and 6 touching pairs reaches a margin of 25 in the fit. The highest is 9. Two separate bodies put in the same places reach 53, 72, 75, 80, 96, 101. ATLAS alone would not be enough: Eros gets a slight plus there too, because a weak version of the pair picture copies its hollows.
+- **The mirror test.** Light is missing at exactly the right moments in 251 of 5,933 asteroids. Missing at equally wrong moments: 4.
+- **They turn up only where they can exist.** Tides lock two rocks face to face only if they are close, and closer than touching is not possible. For asteroids that means turns of roughly half a day to a few days. That is where they are:
+
+![Share of likely pairs by length of the turn](by-turn.png)
+
+*55 likely pairs, 9 of them known before. Of the 738 slowest, 41 also lose light at the right moments, but two bodies win in none. The method doesn't see pairs everywhere. Part of the shape is the method's own: very close pairs look like touching ones, and very wide ones hide each other less often.*
+
+- **Every drop is there.** Henyey: 45 of 45. Goffin: 23 of 23 in December 2021. Magni: 16 of 16 in February 2021. (49938): 14 of 14.
+- **They vanish at the right angle.** Henyey from 25 degrees off goes smoothly between 80 and 100%. Magni from 11 degrees off loses only 0.1 magnitudes instead of 0.5.
+- **Gaia says the same.** 38 of them were also fitted without Gaia and frozen, then compared with what Gaia measured from 2014 to 2020. Same scale: 0.92 +- 0.15.
+
+![Extra light loss foretold by two bodies against the loss measured](forecast-test.png)
+
+*The 51 asteroids together. Across: how much darker than the best single body it should be if it is two bodies. Up: how much darker it was. Each grey dot is one measurement, the black dots are averages. On the blue line: one body. On the red line: two. Neither telescope was used in the fits shown here. (Dots near the middle, where both pictures say nearly the same, are left out.)*
+
+- **The wobble.** An unequal pair moves its light to and fro each turn, an equal pair does not. Cezanne's light alone says size ratio 0.6 and a wobble of 39% of the radius. Gaia's positions show 45 +- 9%. For Henyey and Magni they show none (1.6 +- 2.9% and 3.5 +- 3.8%), so those are nearly twins.
 
 ## The second check
 
-A separate AI program started again from the raw pictures, with its own code and the order to break the claims. It checked Henyey, Goffin, Magni, Cezanne and (49938), not (9557) and (66770).
+A separate AI program started again from the raw pictures, with its own code and the order to break the claims.
 
-- **Henyey holds.** "Probable, very strong", it would sign it as a pair. Magni, Cezanne and (49938) it calls probable, (49938) the weakest.
-- A smooth single body, with any axis, and two touching eggs lose clearly in these four.
-- **What is left is a barbell.** For Henyey and Magni the bridge must be thinner than about a third of the two bodies. For (49938) about the same. For Cezanne a neck half as thick as the bodies fits just as well.
-- **The best test in its file:** a pair fitted to ZTF alone foretells what TESS saw. For Magni and Cezanne it lands within the noise. The best single body misses by 5 to 6 times as much.
+- **Henyey and Goffin hold.** "Probable, very strong", it says about both. It found Goffin's double dips again in both halves of the month and in odd and even turns, and it found that the gap follows the Sun from month to month. It says: quote the gap, not the misfit, because a plain pair of eggs doesn't fit Goffin well.
+- **Magni, Cezanne and (49938)** it calls probable, (49938) the weakest. It said so before the ATLAS test.
+- **Random sample.** The separate program drew six asteroids from the ones TESS saw nearly from the side, wrote the draw down, and measured the raw TESS pictures again itself. One of the six was a pair known before. It took the next one of the draw as a replacement and kept the known one as a control. Of the six new ones **five hold up: (15321), (34873), (35618), (11511) and (27483)**, the last one weakest. **(9607) stays open:** in the month it looked at, the asteroid was too faint to show the drops. By my rule (9607) would be strong. Because of this check I list it as probable. For (11511) it says "holds, strong", but ATLAS says "touching", so that one stays only possible. The test it relied on, the same free body with and without hiding, it set up only after its simpler test had failed on the known pair.
+- **What is left is a barbell.** For Henyey and Magni the bridge must be thinner than about a third of the two bodies. For Cezanne a neck half as thick as the bodies fits just as well.
 - **Its warning:** the side view alone proves nothing. A single body with another axis can copy it. Only the other months and the other telescopes rule that out.
-- **Goffin holds too.** Same class as Henyey. It found the double dips again with its own photometry, in both halves of the month, in odd and even turns, and it found that the gap follows the Sun from month to month (table above). It also says: quote the gap, not the misfit, because a plain pair of eggs doesn't fit Goffin well.
 
-It also found faults in my work, and they are right: I use one mean direction per month although it shifts by up to 8 degrees, one file held only half a month, and I had not tried a barbell. My first error bar for Goffin's gap was too small.
-
-## Why I believe it
-
-- **Every drop is there.** Henyey: 33 of 33 from 21 September to 15 October 2023 and 12 of 12 from 2 to 11 November 2023, on beat within 1 to 3 minutes. Goffin: 23 of 23 in December 2021. Magni: 16 of 16 in February 2021. (49938): 14 of 14.
-- **They vanish at the right angle.** TESS saw Henyey again in April 2025 from 25 degrees off. The light goes smoothly between 80 and 100%. Magni seen from 11 degrees off in January 2026 loses only 0.1 magnitudes instead of 0.5.
-- **Gaia, a third telescope, agrees.** Pairs fitted to TESS and ZTF only (2019 to 2026) and frozen had to foretell the brightness that Gaia measured from 2014 to 2020. Measured loss over foretold loss: Cezanne 1.17 +- 0.03, Magni 1.03 +- 0.07, (49938) 0.93 +- 0.14, where 1 is a perfect hit. For Henyey Gaia has only 3 useful points, two hits and one miss.
-- **The wobble.** An unequal pair moves its light to and fro each turn, an equal pair does not. Cezanne's light alone says size ratio 0.6 and a wobble of 39% of the radius. Gaia's positions show 45 +- 9%. For Henyey and Magni they show none (1.6 +- 2.9% and 3.5 +- 3.8%), so those are nearly twins.
-- **The weight comes out right.** How long the hiding lasts gives the distance, and with the length of the turn that gives a density. It could have come out as anything. It comes out between 0.7 and 3.6 g/cm3, which is what rubble and rock weigh.
-- **Lumpy rocks can't fake it.** I took the real shapes of Eros and Ida, photographed by spacecraft, and three lumpy peanut-shaped bodies, and put them in the place of the pairs. A single rounded body fits every one of them well. Allowing for hiding gains 39 points at most. In Henyey it gains 2,075.
-
-![Light loss foretold for Gaia against light loss measured by Gaia](gaia.png)
-
-*Gaia's brightness was never used in these fits. Red: measurements where the pair should lose light. On the line: exactly as foretold. Grey: no loss foretold.*
-
-![Light loss foretold from TESS against light loss measured by ZTF](foretold.png)
-
-*The same for ZTF, foretold from TESS alone.*
-
-## What the pairs are like
-
-| | Distance between centres | Smaller to bigger | Density |
-|---|---|---|---|
-| Henyey | 5 to 6 radii, 27 to 33 km | nearly 1 | 1.4 to 2.4 g/cm3 |
-| Goffin | 4 to 6 radii, 20 to 30 km | not settled | 0.8 to 2.8 |
-| Magni | 4.4 to 5.5 radii, 28 to 35 km | 0.6 to 1 | 1.9 to 3.6 |
-| (9557) | 7.5 to 8.8 radii, 68 to 80 km | nearly 1 | 1.6 to 2.6 |
-| Cezanne | 4.5 to 5.5 radii, 26 to 32 km | about 0.65 | 0.7 to 1.4 |
-| (49938) | 3.5 to 4.4 radii, 19 to 24 km | 0.8 to 1 | 0.7 to 1.5 |
-
-"Radius" means the radius of one ball with the volume of both. Kilometres come from the listed sizes. All this is rough, see the exam.
+It also found faults in my work, and they are right: I use one mean direction per month although it shifts by up to 8 degrees, one file held only half a month, I had not tried a barbell, and my first error bar for Goffin's gap was too small.
 
 ## How they were found
 
-ZTF photographs the sky every few nights. If two bodies always show each other the same face, they hide each other exactly when the long axis points at us or at the Sun, and only when we look from the side. So I took slowly turning asteroids with a known shape and asked two questions. Is light missing at exactly those moments? Does that fit better than any single rounded body?
+ZTF photographs the sky every few nights. If two bodies always show each other the same face, they hide each other exactly when the long axis points at us or at the Sun, and only when we look from the side. So I took asteroids with a turn of 10 to 200 hours and a known shape and asked: is light missing at exactly those moments?
 
-- **Tested: 1,581 asteroids.** Half of them gain less than 6 points in this test, 94% less than 30. The seven pairs gain 68 to 275. Everything that passed is in [candidates.csv](candidates.csv). Most of the others on it are not settled. I changed one limit of the rule after seeing the first results, because it would have thrown out Henyey.
-- **Exam:** 8 asteroids of the list were known pairs before. 5 of them pass. I compared two with published values, after fitting them. (1089) Tama: 1.1 to 3.0 g/cm3, published 2.52 +- 0.3. (1313) Berna: 0.9 to 2.4, published 1.22 +- 0.15. So the distances are right to 20 or 30%, no better.
-- The search says no, too: (3071), (4801), (27049), (1336), (4752) and (6476) looked promising and did not hold up.
-- 7,244 more asteroids are being tested now. The two strongest hits so far, (8474) Rettig and (12008) Kandrup, were known pairs already. The search didn't know.
+1. **5,933 asteroids** had enough ZTF data. 1,581 of them in a first round, 4,352 in a second one with the shapes from a [newer survey](https://arxiv.org/abs/2610.06082).
+2. **251 passed.** Nearly all of them went through TESS automatically.
+3. **66 were then tested with all three telescopes** and a free spin axis, and after that with ATLAS.
+
+- **Exam:** 20 known pairs were in the two rounds. 14 passed the search. The four strongest hits of the second round were all pairs that other people had found before: Tokai, Kunikov, Rettig and Kandrup.
+- **How exact is the distance?** I compared two known pairs after fitting them. (1089) Tama: 1.1 to 3.0 g/cm3, published 2.52 +- 0.3. (1313) Berna: 0.9 to 2.4, published 1.22 +- 0.15. The separate program, with a simpler shape, got 4.7 for Berna. So distances are right to 20 or 30%, and I give no densities for the new ones.
+- I changed one limit of the first rule after seeing the first results, because it would have thrown out Henyey.
+- It says no, too: (3071), (4801), (27049), (1336), (4752) and (6476) looked promising and did not hold up. For (11511) and (28920) ATLAS says "touching".
 
 Why nobody saw them: the programs that work out shapes treat a locked pair [as one body](https://arxiv.org/abs/2610.06082), and the Gaia team looks for wobbles, which equal pairs don't have.
 
 ## Who was first
 
-- I found no earlier report of two bodies for any of the seven. They are not on [Johnston's list](https://www.johnstonsarchive.net/astro/asteroidmoons.html) of asteroids with moons (22 December 2026) and not on the lists of the Gaia team. I can't rule out one that I missed.
-- **Henyey's turn** was known: [31.466 hours by Durech and others (2020)](https://doi.org/10.1051/0004-6361/202037729), 31.48 by Erasmus and others (2020), 32.2 by Behrend. [Klinglesmith (2013)](https://mpbulletin.org/issues/MPB_40-2.pdf) had 18.986 hours. TESS shows nothing at that rhythm.
-- **Goffin's turn:** 28.8 hours by Pravec (1984), 29.087 from the DAMIT shape model.
-- **Cezanne:** [Warner (2017)](https://mpbulletin.org/issues/MPB_44-4.pdf) gave 3.37 hours from 75 points and asked for more observations. TESS shows less than 0.03 magnitudes at that rhythm. 36.565 hours is from the DAMIT shape model.
-- **(51263), (16941) and (6916)**, below, were suspects of the Gaia team first.
-- The shape models are from the [DAMIT archive](https://damit.cuni.cz/) (Durech, Hanus and others), ZTF brightness from the Fink service, TESS pictures from NASA's archive, Gaia data from ESA.
-
-## The unsettled ones
-
-| | How sure | Turn, hours | Misfit: one body | two touching | two apart | Measurements |
-|---|---|---|---|---|---|---|
-| (16941) 1998 GR7 | open | 25.3 | 1,098 | 472 | 408 | 628 |
-| (6916) Lewispearce | open | 23.5 | 581 | 478 | 454 | 711 |
-| (41460) 2000 NC28 | open | 16.0 | 732 | 567 | 533 | 596 |
-| (51263) 2000 JM69 | open | 25.1 | 760 | 580 | 540 | 687 |
-| (24513) | open | 17.6 | 423 | 312 | 282 | 481 |
-| (9430) Erichthonios | open | 26.3 | 361 | 205 | 195 | 406 |
-
-They do hide a part of themselves. But touching is not far enough behind to be ruled out, or only one telescope saw them well. (9430) is a Jupiter Trojan. Pairs are very rare there, so it deserves a closer look.
+- I looked for all of them on [Johnston's list](https://www.johnstonsarchive.net/astro/asteroidmoons.html) of asteroids with moons (22 December 2026) and on the candidate lists of the Gaia team. Five of the likely ones are on a Gaia list, marked with a star. For the others I found no earlier report, but I can't rule out one that I missed. The light curve database of October 2023 has 25 of the 55 asteroids and marks none as a pair.
+- **The turns are not new.** They come with the shape models of the [DAMIT archive](https://damit.cuni.cz/) (Durech, Hanus and others). Henyey: [31.466 hours, Durech and others (2020)](https://doi.org/10.1051/0004-6361/202037729). Goffin: 28.8 hours, Pravec (1984). For four asteroids the light curve database has another turn, from sparse or short data: Cezanne (3.37 hours), (56654) (27.7), (12051) (4) and (37287) (23). The three telescopes here follow the DAMIT turn.
+- [Klinglesmith (2013)](https://mpbulletin.org/issues/MPB_40-2.pdf) had 18.986 hours for Henyey, [Warner (2017)](https://mpbulletin.org/issues/MPB_44-4.pdf) 3.37 hours for Cezanne, from 75 points. TESS shows nothing at either rhythm.
+- ZTF brightness is from the Fink service, TESS pictures from NASA's archive, Gaia data from ESA, ATLAS brightness from the Minor Planet Center.
 
 ## What is not proven
 
 - Nobody has seen the two bodies as two dots. A star passing behind, or a very sharp picture, would show them.
 - That there is no thin bridge between them.
+- Whether margins of two different asteroids can be compared. They are scaled down for rough data, but not otherwise.
 - Exact sizes, distances and densities. The covers are worked out for egg shapes, real bodies are lumpy.
-
-## When to look
-
-From the side again: Cezanne now, until the end of January 2027 (magnitude 18.6), and January to August 2029 (16.2). (66770) January to March 2029 (17.4). Goffin December 2029 to July 2030 (15.3). Henyey February to May 2032 (13.7). (49938) May to December 2032 (17.9). Magni and (9557) not before 2033. More in [when_to_look.csv](when_to_look.csv). I wrote down 68 drops of Cezanne before they happen: [forecast_cezanne.csv](forecast_cezanne.csv).
+- Each single one of the "probable" ones. Five of six drawn at random held up in the separate check. So I expect that some of the others will fall.
 
 ---
 
