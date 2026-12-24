@@ -12,7 +12,16 @@ Every measured position of an asteroid needs a time. If the time is wrong, the a
 1. **Slow asteroids.** All 35 months I could measure up to December 2020 give between -14.8 and -17.7 seconds. All 19 months I could measure in 2021 and 2022 give between -0.4 and -1.4. The step in between is 15 seconds, half of ZTF's usual 30 second exposure. East-west and north-south motion give the same number, though they have nothing to do with each other.
 2. **The day it changed.** Night by night, the change falls between 21 and 31 December 2020.
 3. **Asteroids near Earth against NASA's orbits.** I wrote the prediction down first (-16 seconds before, -1 after). Result: -15.5 +- 0.3 seconds before (18 nights, 16 asteroids) and -0.7 +- 1.0 after (9 nights). On average they were 0.96 arcseconds off along their path and 0.00 across it, which is what a wrong time does. Six other big telescopes came out between -0.5 and +0.2 seconds in the same test.
-4. **ZTF's own image log.** For six pictures I looked up from before the change, the time in the archive is the start of the exposure in ZTF's public image log, to about a second. For five pictures from after it, the time is 14 to 15 seconds after the start. Example: a 30 second picture of asteroid 1036 began on 26 November 2020 at 09:30:37.3. The archive says 09:30:36.9.
+4. **ZTF's own image log, all of it.** I compared 820,085 reported times of 10,989 asteroids with the start of all 809,389 exposures in ZTF's public log.
+
+| Reported times | Number | Compared with ZTF's log |
+|---|---|---|
+| January 2018 to 21 December 2020 | 466,299 | 99.9% within 2 seconds of the **start** of an exposure, middle value 0.00 seconds after it |
+| 31 December 2020 to 2022 | 353,786 | 100.0% within 2 seconds of the **middle**, middle value 15.00 seconds after the start |
+
+   On every night I looked at from 14 to 21 December 2020, all times are starts. On every night from 31 December 2020 to 6 January 2021, all are middles.
+
+**Why it happened, most likely.** [ZTF's own manual](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_explanatory_supplement.pdf) (June 2020, page 96) warns that the times written in its picture files are the start of the exposure and not the middle. It says nothing about the positions sent to the Minor Planet Center. The times there are the same start times.
 
 The fastest asteroids (over 0.2 arcseconds a second) seem to have had the right time all along (four nights before the change, +0.9 +- 0.3 seconds). ZTF finds those with a separate program for streaks. That may be why nobody seems to have written about it.
 
