@@ -1,0 +1,7 @@
+from group import *
+P=pre(); D=np.array([p[1] for p in P]); G=np.array([p[2] for p in P]); a=np.array([p[3] for p in P]); al=np.array([p[4] for p in P]); ph=np.array([p[5] for p in P]); N_=[p[0] for p in P]; H=np.array([S0[n][0] or np.nan for n in N_]); dD=np.array([abs(S0[n][3] or np.nan) for n in N_])/D; f=lambda w:'%.3f+-%.3f (%d)'%q(P,w); belt=a<3.6
+tx=np.array([S0[n][6] or '?' for n in N_])
+print('low albedo, by quoted size error',' | '.join('%g-%g%% '%(100*x,100*y)+f((al<.035)&(dD>=x)&(dD<y)) for x,y in ((0,.01),(.01,.03),(.03,.08),(.08,1)))); print('albedo .045-.07 same',' | '.join('%g-%g%% '%(100*x,100*y)+f((al>.045)&(al<.07)&(dD>=x)&(dD<y)) for x,y in ((0,.01),(.01,.03),(.03,.08),(.08,1))))
+print('albedo fine, belt',' | '.join('%.3f-%.3f '%(x,y)+f(belt&(al>=x)&(al<y)) for x,y in ((0,.025),(.025,.03),(.03,.035),(.035,.04),(.04,.045),(.045,.05),(.05,.06),(.06,.07))))
+print('Trojans by D',' | '.join('%d-%d '%(x,y)+f((a>4.9)&(D>=x)&(D<y)) for x,y in ((12,20),(20,30),(30,50),(50,120)))); print('belt, G 18-20 by phase',' | '.join('%d-%d '%(x,y)+f(belt&(G>18)&(ph>=x)&(ph<y)) for x,y in ((10,15),(15,17),(17,19),(19,25)))); print('belt, G over 18.5',f(belt&(G>18.5)),'18-18.5',f(belt&(G>18)&(G<18.5)),'Hildas',f((a>3.8)&(a<4.1)),'Trojans L',f((a>4.9)&(al<.05)),f((a>4.9)&(al>=.05)))
+for n in [n for n,t in zip(N_,tx) if t=='V']: z=Z[Z[:,0]==n][0]; print(n,'D %.1f+-%.1f albedo %.2f a %.2f G %.1f S/D %.2f+-%.2f'%(z[13],z[14],z[15],z[12],z[11],z[1]/z[13],z[2]/z[13]))
