@@ -1,0 +1,6 @@
+import json,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.family':'Segoe UI','font.size':11}); fig,ax=plt.subplots(1,3,figsize=(9,3.1),sharey=True)
+for x,(u,n) in zip(ax,((243,'Ida'),(951,'Gaspra'),(433,'Eros'))):
+    d=json.load(open(f'F:/Lopside/truth_{u}.json')); a=np.arange(24)*15; a=np.where(a>180,a-360,a); o=np.argsort(a); k=np.array(d['k'])[o]; e=np.array(d['err'])[o]; a=a[o]; x.fill_between(a,k-e,k+e,color='#8a94a3',alpha=.28,lw=0); x.plot(a,k,color='#5b6675',lw=1.6); x.axhline(0,color='#c9ced6',lw=.8,zorder=0); x.axhline(1,color='#c9ced6',lw=.8,ls=(0,(4,3)),zorder=0); x.errorbar([0],[d['k'][0]],[d['err'][0]],fmt='o',ms=8,color='#b23a4b',capsize=3); x.set_title(f"{n}: {d['k'][0]:.2f} ± {d['err'][0]:.2f}",loc='left',weight='bold',color='#1d2733',fontsize=12); x.set_xticks([-180,-90,0,90,180],['−180°','−90°','0°','90°','180°']); x.set_xlim(-172,187)
+    for z in('top','right'): x.spines[z].set_visible(False)
+ax[0].set_ylabel('measured ÷ predicted'); ax[1].set_xlabel('shape turned away from its real position'); ax[0].text(-168,1.06,'prediction',color='#5b6675',fontsize=9.5); fig.tight_layout(); fig.savefig('F:/Lopside/real-shapes.png',dpi=170)

@@ -53,7 +53,7 @@ Gaia also measured the brightness at every pass. If the orbits are right, it sho
 - For a single asteroid of the list this is strong evidence, not proof.
 - **Periods over 10 days (class B) are unchecked.** Of 7 known doubles with a clear long period none agrees with the known moon, which is too close to make the swing. That could mean second moons further out, or a fault I don't know. So class B is only a list of questions.
 - **No sizes or densities of the moons.** When the two bodies are more than about 0.06 arc seconds apart, Gaia begins to see them separately, and the swing comes out wrong.
-- In (3626), (3930) and (16941) the orbit takes as long as the spin. That can be a moon that always shows the same face to an asteroid that does too. For a small swing it can also be one lopsided body. (26382), at 7.8 hours, may well be one.
+- In (3626), (3930) and (16941) the orbit takes as long as the spin. That can be a moon that always shows the same face to an asteroid that does too. For a small swing it can also be one lopsided body. (26382), at 7.8 hours, may well be one. **Added 24 December: (16941) eclipses itself twice per turn. It is a locked double, probably of two separate bodies: [locked-doubles](../locked-doubles/README.md).**
 - Many known doubles jitter more than their moon can explain. So jitter alone is only a hint. [suspects.csv](suspects.csv) is a list of suspects.
 - Circles only. Oval orbits were tested with invented moons (the period stays right).
 
