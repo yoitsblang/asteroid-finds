@@ -1,0 +1,4 @@
+import sys; f=sys.argv[1]; P1=float(sys.argv[2]); sys.argv=['x','none']; exec(open('F:/Lopside/tess/two.py',encoding='utf8').read().split("if __name__")[0])
+d=fold(f); t,q,y,W=d['raw']; m=np.nanmedian(d['F']); F=np.nan_to_num(d['F'],nan=m); r=(y-np.interp(q,d['q'],F,period=1))/np.interp(q,d['q'],F,period=1); ok=(abs(r)<4*1.4826*np.median(abs(r)))&(W>.3); t,r=t[ok],r[ok]
+def amp(P): x=2*np.pi*t/(P/24); A_=np.c_[np.cos(x),np.sin(x),np.cos(2*x),np.sin(2*x),np.ones(len(t))]; c,s,*_=np.linalg.lstsq(A_,r,rcond=None); return 1-((r-A_@c)**2).sum()/(r**2).sum(),np.ptp(A_@c)
+fr=np.arange(1/12,1/2.2,.0004); g=np.array([amp(1/x) for x in fr]); i=np.argsort(-g[:,0])[:3]; print(f,'points',len(t),'scatter %.3f'%r.std(),'| near %.2f h: strongest swing %.3f mag'%(P1,max(1.086*amp(P1+z)[1] for z in np.arange(-.03,.031,.002))),'| strongest anywhere 2.2-12 h:',[(round(1/fr[k],3),round(1.086*g[k,1],3),round(g[k,0],4)) for k in i])

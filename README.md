@@ -5,7 +5,7 @@ Searches through public asteroid data, with the lists, the tests and the mistake
 | Folder | What is in it |
 |---|---|
 | [asteroid-273021](asteroid-273021/README.md) | An asteroid that threw off dust in summer 2024, with the picture of its tail. No earlier report found |
-| [locked-doubles](locked-doubles/README.md) | Two asteroids that eclipse themselves: (16941) and (6916) Lewispearce lose up to half their light twice per turn, seen by two telescopes. Both were candidates of the Gaia team. With a test of Gaia's light wobble on 4,306 asteroids with a known shape |
+| [locked-doubles](locked-doubles/README.md) | Asteroids that eclipse themselves. Seven that are listed as single rocks look like pairs: (1365) Henyey and (1722) Goffin very strong, (9670) Magni and (9557) strong, (6674) Cezanne, (49938) and (66770) probable. Seen in TESS, ZTF and Gaia data. A thin bridge between the halves is not ruled out. With six open cases and a search of 1,581 asteroids |
 | [hidden-moons](hidden-moons/README.md) | 40 asteroids whose light swings in a small circle, the sign of a moon, with the period of each: 6 known doubles, 13 earlier candidates of the Gaia team, 21 on no list found. For (6364) a second space telescope alone finds the same period. With dates to check them |
 | [telescope-clocks](telescope-clocks/README.md) | The clocks of 211 telescopes read from the asteroids. All ZTF positions measured from 2017 to 2020 carry a time about 15 seconds too early; 40 stations were off by more than a second in some year |
 | [atlas-star-motion](atlas-star-motion/README.md) | The ATLAS asteroid telescopes use star positions from 2015 without the motion of the stars since. Size, proof and a correction |

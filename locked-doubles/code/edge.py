@@ -11,4 +11,4 @@ for u in [int(x) for x in sys.argv[1:]]:
             while k+1<len(ok) and ok[k+1]: k+=1
             m=i+int(np.argmin(mag[i:k+1])); print(u,d(jd[i]),'to',d(jd[k]),'V %.1f'%mag[i:k+1].min(),'at',d(jd[m]),'off edge %.0f to %.0f'%(mid[i],mid[k])); out.append([u,B[u]['P'],d(jd[i]),d(jd[k]),round(float(mag[i:k+1].min()),1),round(float(abs(mid[i:k+1]).min()),1)]); i=k
         i+=1
-f=csv.writer(open('C:/Users/HP-Omen/Documents/Sky Hunt/release/locked-doubles/when_to_look.csv','w',newline='')); f.writerow('number,turn_h,from,to,brightest_V,closest_to_edge_on_deg'.split(',')); f.writerows(out)
+f=csv.writer(open('when_to_look.csv','w',newline='')); f.writerow('number,turn_h,from,to,brightest_V,closest_to_edge_on_deg'.split(',')); f.writerows(out)
