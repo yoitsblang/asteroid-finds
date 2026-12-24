@@ -5,6 +5,7 @@ Searches through public asteroid data, with the lists, the tests and the mistake
 | Folder | What is in it |
 |---|---|
 | [asteroid-273021](asteroid-273021/README.md) | An asteroid that threw off dust in summer 2024, with the picture of its tail. No earlier report found |
+| [telescope-clocks](telescope-clocks/README.md) | The clocks of 211 telescopes read from the asteroids. All ZTF positions measured from 2017 to 2020 carry a time about 15 seconds too early; 40 stations were off by more than a second in some year |
 | [atlas-star-motion](atlas-star-motion/README.md) | The ATLAS asteroid telescopes use star positions from 2015 without the motion of the stars since. Size, proof and a correction |
 | [hungaria-spreading](hungaria-spreading/README.md) | The Hungaria asteroid family seen spreading apart: drift against distance for 4,438 members (15.6 errors, confirmed on a fresh sample). Age read from the speed: about 175 million years |
 | [asteroid-masses](asteroid-masses/README.md) | 155 asteroids weighed by the flybys of 11,018 small ones, with Gaia, 20 ground telescopes and the first Rubin positions. Ceres and Vesta within 0.03% of the Dawn spacecraft; three not weighed this way before |

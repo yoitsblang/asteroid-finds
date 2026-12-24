@@ -32,6 +32,8 @@ Gaia (Data Release 4) measured these asteroids from 2014 to 2020 to about a thou
 | My orbit program against NASA's (JPL Horizons), 9 asteroids, 1993 to 2025 | 1 to 24 km apart, no common push |
 | Same slope measured in windows all over the belt | typically 10, largest 20 |
 
+**Telescope clocks (added 23 December, evening).** Some telescopes reported wrong times, ZTF by [15 seconds until the end of 2020](../telescope-clocks/README.md). With 349 station years of clock errors taken out the slope is 56.2 +- 3.5 (15.9 errors), before that 56.9 +- 3.6 with the same 4,694 members. Without any ZTF position: 56.2 +- 3.6. The clocks did not make this result.
+
 ## What is not settled
 
 - **A false slope of 10 to 17 is possible.** The asteroids outside the family are few and give 16.8 +- 10.7. My written rule was to take that off: then the age is 248 +- 87 million years.
