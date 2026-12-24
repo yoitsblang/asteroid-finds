@@ -45,6 +45,10 @@ These three rest on a single small asteroid each. My own rule asks for two, so t
 - The ATLAS telescopes use star positions of 2015 ([separate page](../atlas-star-motion/README.md)). Without a correction this bends exactly the kind of path that is needed here.
 - Every telescope was graded by year and star catalogue against Gaia orbits, so good and bad positions get the right weight.
 
+## Checked again: the wrong telescope clocks
+
+The same evening I found that all positions of the ZTF telescope before 29 December 2020 carry a time about 15 seconds off ([separate page](../telescope-clocks/README.md)). These positions were in the weighing. So all 11,018 small asteroids were run again without them. Of 201 masses known better than 5 errors none moved by more than 0.21 of its error (median 0.05). Ceres 62.6471 became 62.6478, Vesta 17.2873 became 17.2875. The list stands as it is.
+
 ## Limits
 
 - Errors are widened by the scatter of the ghosts (1.15). A mass from one flyby can still be wrong if that small asteroid met something unknown.
