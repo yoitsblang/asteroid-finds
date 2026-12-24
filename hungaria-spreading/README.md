@@ -9,8 +9,8 @@ Here they are. The farther a piece sits from the middle, the faster it still mov
 It works like the expanding universe: distance divided by speed gives the time since the start. No size, density or surface has to be assumed.
 
 - **4,438 members:** slope 57.1 +- 3.7 (in 0.0001 AU per AU per million years), 15.6 times its error.
-- **Age: about 175 million years** (+- 11 from the measurement alone). With everything below that could shift it: between about 150 and 250.
-- Ages worked out before from the shape of the family and a theoretical push: [208 +- 65 and 205 +- 62](https://arxiv.org/pdf/1504.05461) (Spoto and others 2015), 274 (Milani and others 2010), [about 500](https://boulder.swri.edu/~bottke/Reprints/Warner_2009_Hungaria_Review_Final.pdf) (Warner and others 2009). This measurement agrees with the first two. An age of 500 would need a slope of 20 instead of 57.
+- **Age: about 175 million years** (+- 11 from the measurement alone). With everything below that could shift it: between about 135 and 250.
+- Ages worked out before from the shape of the family and a theoretical push: [208 +- 65 and 205 +- 62](https://arxiv.org/pdf/1504.05461) (Spoto and others 2015), 274 (Milani and others 2010), [about 500](https://boulder.swri.edu/~bottke/Reprints/Warner_2009_Hungaria_Review_Final.pdf) (Warner and others 2009). The newest one, from the family's shape and how often its spins change, is [220, between 170 and 330](https://iopscience.iop.org/article/10.3847/PSJ/ae6501) (Dermott, Christou and Li, May 2026). This measurement agrees with all but the last of the older ones. An age of 500 would need a slope of 20 instead of 57.
 
 ## How
 
@@ -36,9 +36,9 @@ Gaia (Data Release 4) measured these asteroids from 2014 to 2020 to about a thou
 
 ## What is not settled
 
-- **A false slope of 10 to 17 is possible.** The asteroids outside the family are few and give 16.8 +- 10.7. My written rule was to take that off: then the age is 248 +- 87 million years.
+- **A false slope of 10 to 17 is possible.** The asteroids outside the family are few and give 16.8 +- 10.7. My written rule was to take that off: then the age is 248 +- 87 million years, and 500 is only 1.8 errors away.
 - **The middle is off.** The drift is zero at 1.958 AU, not at 1.944 AU where (434) Hungaria sits. Either more pieces drift inward than outward, or a small common error is left in the Gaia positions. It shifts the line, not its slope.
-- **The clock assumes each piece always drifted as it does now.** In a simulation with spins that change, a spread-out start and spins that creep upright, the true age comes out 22% lower to 14% higher than distance over speed.
+- **The clock assumes each piece always drifted as it does now.** In a simulation with spins that change, a spread-out start and spins that creep upright, the true age comes out 22% lower to 14% higher than distance over speed. With the spin times of Dermott and others (70 to 220 million years) 175 becomes 134 to 157.
 - Other families: 38,000 members of all other large families together point the same way (over 6 errors), but only 2 to 3 errors once a smooth false drift with distance is allowed. That is a hint, not a finding. No single other family is clear yet.
 
 ## Who did what before
