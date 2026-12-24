@@ -48,7 +48,19 @@ Two checks that use no motion data at all:
 
 If the push is weakened in step with the family column, the four values fit (chi square 6.2 for 3, probability 0.10). One push for all shapes does not fit (14.7 for 3, probability 0.002). This does not prove that wrong directions are the whole story. A real difference between shapes may remain.
 
-What to do with it: a study that uses the Gaia DR4 spin directions should treat those with an axis ratio over 0.85 (13% of the list) with care. The Gaia team itself warns that nearly round bodies are hard to solve.
+**Added in the evening: the number of brightness points matters as much as the shape.** For each family I took the share of forward spinners on the outer side minus the share on the inner side. 1 would be perfect order, 0 none, and a lopsided family can't fake it. No motion data is used.
+
+| Brightness points in Gaia DR4 | Place 0.3 to 0.6 of the way to the family's edge | Place 0.6 to 1 |
+|---|---|---|
+| under 30 | 0.28 +- 0.05 | 0.35 +- 0.08 |
+| 30 to 40 | 0.40 +- 0.04 | 0.55 +- 0.05 |
+| 40 to 50 | 0.45 +- 0.04 | 0.55 +- 0.06 |
+| 50 to 65 | 0.55 +- 0.04 | 0.56 +- 0.05 |
+| over 65 | 0.54 +- 0.05 | 0.66 +- 0.06 |
+
+The place in a family has nothing to do with how often Gaia looked. So the order should be the same in every line, and it isn't. If all directions in the last line were right, about 1 in 4 of those with under 30 points would be wrong. For round ones (over 0.85) with under 40 points no order can be seen at all (-0.18 +- 0.15).
+
+What to do with it: a study that uses the Gaia DR4 spin directions should treat those with an axis ratio over 0.85 (13% of the list) or with fewer than 30 to 40 brightness points with care. The Gaia team itself warns that nearly round bodies are hard to solve.
 
 ## Limits
 
