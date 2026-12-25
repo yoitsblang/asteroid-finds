@@ -16,6 +16,7 @@ Searches through public asteroid data, with the lists, the tests and the mistake
 | [dark-comets](dark-comets/README.md) | Do ordinary asteroids leak gas unseen? The paths of 150,017 of them say no: objects like the big dark comets near the Earth are fewer than 1 in 18,000 in the belt. Two weak cases to watch |
 | [quiet-asteroids](quiet-asteroids/README.md) | Three searches for hidden dust around ordinary asteroids, all empty: no hidden comet among 90,417, no thin haze, and the idea that 5% have faint tails does not hold |
 | [fast-asteroids](fast-asteroids/README.md) | Asteroids that spin too fast for a loose pile of rock, from a search of all 620,333 numbered asteroids with enough data |
+| [unclaimed-sightings](unclaimed-sightings/README.md) | Seven sightings from the Minor Planet Center's file of unmatched ones that fit near-Earth asteroids: four cleanly, three less well. Main result: that file has almost nothing left for near-Earth asteroids |
 | [asteroid-pairs](asteroid-pairs/README.md) | 643 asteroids listed under two names, 61 split pairs not found in public lists, and 19 new spins |
 
 If you find a mistake, or know an earlier publication of anything here, please open an issue. Corrections are made in the open.
